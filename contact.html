@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - PackingList</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        display: flex;
+    }
+
+    /* LEFT SIDEBAR */
+    .sidebar {
+        width: 230px;
+        background: #333;
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        padding-top: 40px;
+    }
+
+    .sidebar a {
+        display: block;
+        padding: 15px 25px;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .sidebar a:hover {
+        background: #555;
+    }
+
+    /* MAIN CONTENT AREA */
+    .main {
+        margin-left: 230px; /* Space for sidebar */
+        padding: 30px;
+        width: calc(100% - 230px);
+    }
+
+    .header {
+        background: #4a5568;
+        color: white;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    .header h1 {
+        margin: 0;
+    }
+
+    /* CONTACT BOX */
+    .contact-section {
+        max-width: 800px;
+        margin-top: 30px;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-section h2 {
+        text-align: center;
+    }
+
+    .contact-info {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+    }
+
+    form button {
+        background: #4a5568;
+        color: white;
+        padding: 14px;
+        border: none;
+        width: 100%;
+        font-size: 18px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    form button:hover {
+        background: #333;
+    }
+
+    @media(max-width: 700px) {
+        .sidebar {
+            width: 180px;
+        }
+        .main {
+            margin-left: 180px;
+            width: calc(100% - 180px);
+        }
+    }
+
+    @media(max-width: 550px) {
+        .sidebar {
+            position: absolute;
+            width: 100%;
+            height: auto;
+        }
+        .main {
+            margin-left: 0;
+            width: 100%;
+            margin-top: 200px;
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Sidebar Navigation -->
+<div class="sidebar">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="help.html">❓ Help</a>
+    <a href="contact.html">📞 Contact</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+    <div class="header">
+        <h1>Contact Us</h1>
+        <p>We are here to assist you anytime.</p>
+    </div>
+
+    <div class="contact-section">
+        <h2>Get in Touch</h2>
+
+        <div class="contact-info">
+            📍 <b>Address:</b> Hyderabad, Telangana, India <br>
+            📧 <b>Email:</b> support@packinglist.com <br>
+            📞 <b>Phone:</b> +91 98765 43210 <br>
+            🕒 <b>Working Hours:</b> Mon–Sat (9 AM – 7 PM)
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button>Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

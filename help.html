@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Help - PackingList</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        background: #333;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: flex-end; /* RIGHT ALIGN */
+        align-items: center;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .navbar a:hover {
+        color: #ddd;
+    }
+
+    /* PAGE HEADER */
+    .header {
+        padding: 40px;
+        text-align: center;
+        background: #4a5568;
+        color: white;
+    }
+
+    /* FAQ SECTION */
+    .faq-container {
+        max-width: 900px;
+        margin: 40px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .faq {
+        margin-bottom: 20px;
+    }
+
+    .faq h3 {
+        cursor: pointer;
+        background: #eee;
+        padding: 12px;
+        border-radius: 6px;
+    }
+
+    .faq p {
+        display: none;
+        padding: 12px;
+        background: #f9f9f9;
+        margin: 0;
+        border-left: 3px solid #4a5568;
+        border-radius: 0 0 6px 6px;
+    }
+</style>
+</head>
+<body>
+
+<!-- RIGHT-ALIGNED NAVBAR -->
+<div class="navbar">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="help.html">❓ Help</a>
+    <a href="contact.html">📞 Contact</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="header">
+    <h1>Help & Support</h1>
+    <p>Find answers to common questions</p>
+</div>
+
+<!-- FAQ SECTION -->
+<div class="faq-container">
+
+    <div class="faq">
+        <h3 onclick="toggleFAQ('q1')">1. How do I create a packing list?</h3>
+        <p id="q1">Go to the Packing page → Click “Add Item” → Type the item name → Add it to your list.</p>
+    </div>
+
+    <div class="faq">
+        <h3 onclick="toggleFAQ('q2')">2. Can I remove items?</h3>
+        <p id="q2">Yes! Click the delete/remove button next to the item.</p>
+    </div>
+
+    <div class="faq">
+        <h3 onclick="toggleFAQ('q3')">3. How do I reset the list?</h3>
+        <p id="q3">Use the “Clear All” button to remove all items at once.</p>
+    </div>
+
+    <div class="faq">
+        <h3 onclick="toggleFAQ('q4')">4. Is my list saved?</h3>
+        <p id="q4">If your browser storage is enabled, your list stays saved even after closing the window.</p>
+    </div>
+
+</div>
+
+<!-- TOGGLE SCRIPT -->
+<script>
+function toggleFAQ(id) {
+    let ans = document.getElementById(id);
+    ans.style.display = ans.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

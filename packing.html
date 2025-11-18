@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packing List</title>
+    <link rel="stylesheet" href="packing.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">PackingList</div>
+    <ul class="nav-links">
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">ℹ️ About</a></li>
+        <li><a href="help.html">❓ Help</a></li>
+        <li><a href="contact.html">📞 Contact</a></li>
+    </ul>
+</nav>
+
+<h1 class="title">Packing List by Season, Gender & Child</h1>
+
+<!-- Season Selector -->
+<div class="season-buttons">
+    <button onclick="showSeason('summer')">☀️ Summer</button>
+    <button onclick="showSeason('winter')">❄️ Winter</button>
+    <button onclick="showSeason('rainy')">🌧️ Rainy</button>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div id="season-container"></div>
+
+<!-- Add Custom Item -->
+<div class="add-box">
+    <h3>Add Your Own Item</h3>
+    <input type="text" id="customItem" placeholder="Enter item name">
+    <button onclick="addCustomItem()">Add Item ➕</button>
+</div>
+
+<a class="view-btn" href="mylist.html">View My Custom List →</a>
+
+<script src="packing.js"></script>
+</body>
+</html>

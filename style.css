@@ -1,0 +1,148 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 15px 25px;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* space between logo & text */
+    color: white;  /* makes "PackingList" white */
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4CAF50;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background-image: url('background.png'); /* Add your image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.65);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 600px;
+    color: #fff;
+    transform: scale(0.9);
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.overlay h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.overlay p {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #4CAF50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3c9c44;
+    transform: translateY(-3px);
+}
+
+/* Floating Icons Animation */
+.floating-icons {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    z-index: 1;
+}
+
+.icon {
+    width: 70px;
+    opacity: 0.8;
+    animation: float 4s ease-in-out infinite alternate;
+}
+
+.icon:nth-child(2) {
+    animation-duration: 5s;
+}
+
+.icon:nth-child(3) {
+    animation-duration: 6s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0px);
+    }
+    to {
+        transform: translateY(-25px);
+    }
+}

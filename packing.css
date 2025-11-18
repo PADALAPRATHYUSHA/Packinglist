@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url("packing-bg.avif") no-repeat center center/cover;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    height: 100%;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35); /* transparent black */
+    backdrop-filter: blur(2px);
+    z-index: -1;
+}
+
+.navbar {
+    width: 100%;
+    background: #333;
+    padding-right: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.season-buttons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.season-buttons button {
+    padding: 12px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background: #ff5722;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.table-box {
+    width: 90%;
+    margin: 20px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #ff5722;
+    color: white;
+}
+
+.add-box {
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.add-box input {
+    padding: 10px;
+    width: 60%;
+}
+
+.add-box button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.view-btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 20px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
